@@ -1,2 +1,0 @@
-description = "Generate student feedback using the student-feedback prompt template."
-prompt = 'Используй @prompts\student-feedback.md для составления отзыва по {{args}}. Результат помести в "@.\temp\фамилия_имя_отчество-YYYY-MM-DD.json"'

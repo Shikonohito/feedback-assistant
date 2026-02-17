@@ -1,0 +1,2 @@
+description = "Generate student feedback using the student-feedback prompt template."
+prompt = 'Используй @prompts/student-feedback.md для составления отзыва по {{args}}. Результат помести в "@feedbacks/output/фамилия_имя_отчество-YYYY-MM-DD.json". Перепроверь созданный json файл. Затем вызови ".venv\Scripts\python.exe @scripts/json_to_docx.py путь_к_созданному_json_файлу".'
