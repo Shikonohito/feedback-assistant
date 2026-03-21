@@ -1,17 +1,17 @@
 feedbacks/*
-!feedbacks/total_template.docx
 
 !feedbacks/input/
 feedbacks/input/*
 !feedbacks/input/example.txt
 !feedbacks/input/helper.txt
+!feedbacks/input/example_group
 
 !feedbacks/output/
 feedbacks/output/*
 !feedbacks/output/example.docx
 !feedbacks/output/example.json
+!feedbacks/output/example_group/
 
-temp/*
 
 .idea/*
 .venv/*
